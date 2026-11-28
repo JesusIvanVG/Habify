@@ -1,0 +1,24 @@
+@RHABBIT_HostAddress = http://localhost:5000
+@ContentType = application/json
+@AuthToken = your_token_here
+
+### Registro de usuario
+POST {{RHABBIT_HostAddress}}/api/auth/register
+Content-Type: {{ContentType}}
+
+{
+  "username": "testuser",
+  "email": "test@rhabbit.com",
+  "password": "123456",
+  "firstName": "Test",
+  "lastName": "User"
+}
+
+### Login
+POST {{RHABBIT_HostAddress}}/api/auth/login
+Content-Type: {{ContentType}}
+
+{
+  "username": "testuser",
+  "password": "123456"
+}

@@ -1,0 +1,41 @@
+{
+  "expo": {
+    "name": "RHABBIT",
+    "slug": "HabifyAppUI",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kirukatoo.rhabbit"
+    },
+    "android": {
+      "package": "com.kirukatoo.rhabbit",
+      "versionCode": 1,
+      "permissions": [
+        "NOTIFICATIONS",
+        "com.android.vending.BILLING"
+      ],
+      "usesCleartextTraffic": true,
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "47194522-da38-4ced-8a5a-2082895be778"
+      }
+    }
+  }
+}
